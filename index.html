@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device=width", initial-scale="1.0" />
+    <title>Vista Care - Natural skincare</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,500;1,14..32,500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Vista Care</div>
+      
+      <nav>
+        <a href="products">Products</a>
+        <a href="about">About</a>
+        <a href="reviews">Reviews</a>
+      </nav>
+
+      <div class="icons">
+        <button class="icon-btn"><i class="fas fa-search"></i></button>
+        <button class="icon-btn"><i class="fas fa-user"></i></button>
+        <button class="icon-btn"><i class="fas fa-shopping-cart"></i></button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <div class="tags">
+          <span class="tag">Pure Care</span>
+          <span class="tag">Natural Beauty</span>
+          <span class="tag">Fresh Skin</span>
+        </div>
+        <h1>Shine Naturally with Morning Sun</h1>
+        <p>
+          Awaken your skin with the gentle power of the morning sun. With
+          carefully selected ingredients designed to hydrate, protect, and
+          refresh, each product works in harmony with your skin to reveal a
+          healthy, luminous complexion.
+        </p>
+      </div>
+
+      <div class="hero-image">
+      <img
+        src="https://images.unsplash.com/photo-1552693673-1bf958298935?w=900&h=600&fit=crop"
+        alt=""
+      />
+      <div class="product-card-hero">
+           <img src="https://images.unsplash.com/photo-1665763630810-e6251bdd392d?w=300&h=300&fit=crop" alt="">
+           <h3>Pure Natural Serum</h3>
+           <p class="subtitle">Brightens and protects Skin</p>
+           <div class="price">$16.99</div>
+           <button class="add-btn">Add to Cart</button>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="about-content">
+             <h2>About Vista Care</h2>
+             <p>At Vista Care, we believe that true beaty comes from nature. Our mission is to help you shine naturally by providing simple, effective skincare that nourishes and enhances your natural glow. </p>
+             <p>We create products with carefully selected ingredients to keep your skin healthy, radiant, and confidently you every day.
+             very formula is thoughtfully crafted with skin-loving ingredients designed to hydrate, protect, and rejuvenate giving your skin exactly what it needs to look and feel its best.</p>
+             <p>At Vista Care, it’s not just about skincare it’s about embracing your natural glow and feeling beautiful in your own skin.</p>
+        </div>
+
+        <div class="about-features">
+        <div class="feature-card">
+            <i class="fas fa-leaf"></i>
+            <h3>Science-Backed</h3>
+            <p>Only pure botenical ingredients, no synthetic additives or harsh chemicals</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-flask"></i>
+            <h3>Science-Backed</h3>
+            <p>Formulated with proven ingredients supported by dermatological research</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-recycle"></i>
+            <h3>Eco-Friendly</h3>
+            <p>Sustainable packaging and ethically sourced ingredients from around the world</p>
+        </div>
+         <div class="feature-card">
+            <i class="fas fa-heart"></i>
+            <h3>Cruelty-Free</h3>
+            <p>Never tested on animals, certified vegan and proudly cruelty-free</p>
+        </div>
+        </div>
+     </section>
+
+     <section class="products-section" id="products">
+        <div class="section-header">
+            <h2>Skin Essentials Products</h2>
+            <button class="view-all">See all Products<i class="fas fa-arrow-right"></i></button>
+        </div>
+        <div class="products-grid" id="productsGrid"></div>
+     </section>
+
+     <section class="testimonials" id="reviews">
+        <h2>Why Customers Love Us</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-rating">★★★★★</div>
+                <div class="testimonial-text">"Exceptional quality and visible results. This skincare line has completely transformed my routine. My complexion is brighter, more even, and deeply nourished."</div>
+                <div class="testimonial-author">Mark Peterson</div>
+            </div>
+             <div class="testimonial-card">
+                <div class="testimonial-rating">★★★★★</div>
+                <div class="testimonial-text">"I’ve tried so many skincare products, but nothing worked like this. My skin feels smoother, brighter, and healthier in just a few weeks. I’m honestly so impressed!"</div>
+                <div class="testimonial-author">Jane Catherine</div>
+            </div>
+             <div class="testimonial-card">
+                <div class="testimonial-rating">★★★★★</div>
+                <div class="testimonial-text">"used to struggle with dull, uneven skin, but this product gave me a glow I never thought I could achieve. It feels amazing to finally love my skin again."</div>
+                <div class="testimonial-author">Rachel Rodriguez</div>
+            </div>
+        </div>
+     </section>
+     
+     <section class="newsletter">
+        <h2>Stay in the Glow</h2>
+        <p>Subscribe to get exclusive skincare tips and special offers</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you For Subscribing!')" autocomplete="off">
+            <input type="email" placeholder="Enter your email address...." required>
+            <button type="submit">Subscribe</button>
+        </form>
+     </section>
+
+     <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Vista Care</h3>
+                <p>Bringing you the finest natural skincare solution for radiant, healthy skin. We believe in the power of nature.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <a href="#about">About Us</a>
+                <a href="#products">Products</a>
+                <a href="#reviews">Reviews</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Customer Support</h4>
+                <a href="#">Shipping info</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQ</a>
+                <a href="#">Track Order</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Refund Policy</a>
+            </div>
+        </div>
+
+        <div class="footer-button">
+            <p>&copy; 2026 Vista Care. All rights reserved. | crafted with care for your skin</p>
+        </div>
+     </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
